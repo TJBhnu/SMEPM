@@ -1,0 +1,8 @@
+h5py==3.16.0
+matplotlib==3.11.0
+numpy==2.5.0
+PyYAML==6.0.3
+scikit_learn==1.9.0
+scipy==1.18.0
+torch==2.11.0+cu128
+tqdm==4.67.3
